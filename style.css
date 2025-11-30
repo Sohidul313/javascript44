@@ -1,0 +1,40 @@
+/* function fetchdatafromserver() {
+
+    const ourPromise = new Promise((resolve, reject) => {
+
+        setTimeout(() => {
+            resolve({ data: "here is your data" });
+        }, 1000);
+
+    });
+
+    return ourPromise;
+}
+
+function displayFuntion(data) {
+    console.log(("display the data" , data));
+    
+}
+
+
+// function displayFuntion(){
+//     console.log("displayFuntion");
+    
+// }
+
+
+// fetchdatafromserver();
+
+// displayFuntion();
+
+
+fetchdatafromserver()
+.then((data) => {
+    console.log(data);
+    
+    
+})
+
+.then((err) => {
+    displayFuntion(err);
+}); */
